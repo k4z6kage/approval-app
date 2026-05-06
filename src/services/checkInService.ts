@@ -1,4 +1,3 @@
-<![CDATA[
 import { supabase } from "@/integrations/supabase/client";
 
 export const checkInService = {
@@ -64,4 +63,3 @@ export const checkInService = {
     return data || [];
   },
 };
-</![CDATA[>>

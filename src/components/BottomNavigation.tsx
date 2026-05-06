@@ -1,4 +1,3 @@
-<![CDATA[
 import Link from "next/link";
 import { useRouter } from "next/router";
 import { Calendar, Users, BarChart3, Settings, Home } from "lucide-react";
@@ -38,4 +37,3 @@ export function BottomNavigation() {
     </nav>
   );
 }
-</![CDATA[>>

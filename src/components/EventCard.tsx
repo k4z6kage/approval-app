@@ -1,4 +1,3 @@
-<![CDATA[
 import { Calendar, MapPin, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -88,4 +87,3 @@ export function EventCard({ event, participantCount = 0, onClick }: EventCardPro
     </Card>
   );
 }
-</![CDATA[>>
