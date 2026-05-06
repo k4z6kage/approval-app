@@ -23,7 +23,7 @@ export default function CreateEventPage() {
     location: "",
     start_date: "",
     end_date: "",
-    capacity: "",
+    max_participants: 100,
     status: "draft" as const,
   });
 
@@ -38,7 +38,7 @@ export default function CreateEventPage() {
         location: formData.location,
         start_date: formData.start_date,
         end_date: formData.end_date,
-        capacity: formData.capacity ? parseInt(formData.capacity) : null,
+        max_participants: formData.max_participants,
         status: formData.status,
       });
 
@@ -135,14 +135,15 @@ export default function CreateEventPage() {
                 </div>
               </div>
 
-              <div className="space-y-2">
-                <Label htmlFor="capacity">Kapasitas</Label>
+              <div>
+                <Label htmlFor="max_participants">Maksimal Peserta</Label>
                 <Input
-                  id="capacity"
+                  id="max_participants"
+                  name="max_participants"
                   type="number"
-                  placeholder="Maksimal peserta"
-                  value={formData.capacity}
-                  onChange={(e) => setFormData({ ...formData, capacity: e.target.value })}
+                  value={formData.max_participants}
+                  onChange={(e) => setFormData({ ...formData, max_participants: parseInt(e.target.value) || 0 })}
+                  placeholder="100"
                 />
               </div>
 
