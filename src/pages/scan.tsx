@@ -1,4 +1,3 @@
-<![CDATA[
 "use client";
 
 import { useState, useEffect } from "react";
@@ -138,4 +137,3 @@ export default function ScanPage() {
     </div>
   );
 }
-</![CDATA[>>
