@@ -37,7 +37,7 @@ export const eventService = {
     return data;
   },
 
-  async createEvent(event: EventInsert) {
+  async createEvent(event: Omit<EventInsert, "organizer_id">) {
     const { data: session } = await supabase.auth.getSession();
     if (!session.session) throw new Error("User not authenticated");
 
