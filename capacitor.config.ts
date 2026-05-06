@@ -1,4 +1,3 @@
-<![CDATA[
 import { CapacitorConfig } from '@capacitor/core';
 
 const config: CapacitorConfig = {
@@ -17,4 +16,3 @@ const config: CapacitorConfig = {
 };
 
 export default config;
-</![CDATA[>>
