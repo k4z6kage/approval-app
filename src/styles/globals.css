@@ -1,4 +1,3 @@
-<![CDATA[
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap');
 
 @tailwind base;
@@ -18,13 +17,13 @@
     --secondary: 210 20% 92%;
     --secondary-foreground: 0 0% 15%;
     --muted: 210 20% 92%;
-    --muted-foreground: 210 10% 40%;
+    --muted-foreground: 0 0% 40%;
     --accent: 32 100% 55%;
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
-    --border: 210 20% 82%;
-    --input: 210 20% 82%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 85%;
+    --input: 0 0% 85%;
     --ring: 210 79% 52%;
     --radius: 0.75rem;
   }
@@ -36,30 +35,12 @@
   }
   body {
     @apply bg-background text-foreground font-body;
-    font-feature-settings: "rlig" 1, "calt" 1;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-heading;
+    @apply font-heading font-semibold;
   }
 }
 
-/* Mobile optimizations */
-@layer base {
-  html {
-    -webkit-tap-highlight-color: transparent;
-    -webkit-touch-callout: none;
-  }
-  
-  body {
-    overscroll-behavior-y: contain;
-  }
-  
-  input, textarea, select {
-    font-size: 16px;
-  }
-}
-
-/* Bottom navigation safe area */
 @layer utilities {
   .pb-safe {
     padding-bottom: max(env(safe-area-inset-bottom), 1rem);
@@ -69,4 +50,3 @@
     padding-top: max(env(safe-area-inset-top), 1rem);
   }
 }
-</![CDATA[>>
